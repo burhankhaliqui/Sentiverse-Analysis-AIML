@@ -1,0 +1,82 @@
+{
+  "sota_logistic_word_char": {
+    "accuracy": 0.7868715978226065,
+    "precision_macro": 0.7841612190674759,
+    "recall_macro": 0.7845762105943487,
+    "macro_f1": 0.783822338336182,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.84      0.80      0.82      6355\n     neutral       0.73      0.79      0.76      5123\n    positive       0.78      0.77      0.77      4137\n\n    accuracy                           0.79     15615\n   macro avg       0.78      0.78      0.78     15615\nweighted avg       0.79      0.79      0.79     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.776386404293381,
+    "code_switched_accuracy": 0.7963800904977375
+  },
+  "sota_linear_svm_word_char": {
+    "accuracy": 0.7829010566762729,
+    "precision_macro": 0.7803041521611346,
+    "recall_macro": 0.7790361663435919,
+    "macro_f1": 0.7793568036173006,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.83      0.81      0.82      6355\n     neutral       0.74      0.78      0.76      5123\n    positive       0.78      0.75      0.76      4137\n\n    accuracy                           0.78     15615\n   macro avg       0.78      0.78      0.78     15615\nweighted avg       0.78      0.78      0.78     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.7712184456370503,
+    "code_switched_accuracy": 0.7839366515837104
+  },
+  "sota_sgd_modified_huber": {
+    "accuracy": 0.7748318924111431,
+    "precision_macro": 0.7809768130477351,
+    "recall_macro": 0.7643596529566242,
+    "macro_f1": 0.7694081904861582,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.80      0.83      0.81      6355\n     neutral       0.72      0.79      0.75      5123\n    positive       0.83      0.68      0.75      4137\n\n    accuracy                           0.77     15615\n   macro avg       0.78      0.76      0.77     15615\nweighted avg       0.78      0.77      0.77     15615\n",
+    "urdu_only_accuracy": 0.0,
+    "roman_only_accuracy": 0.7602862254025045,
+    "code_switched_accuracy": 0.7624434389140271
+  },
+  "sota_complement_nb_word_char": {
+    "accuracy": 0.7442843419788665,
+    "precision_macro": 0.7406646393978266,
+    "recall_macro": 0.7402295532156148,
+    "macro_f1": 0.7402348272897923,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.80      0.78      0.79      6355\n     neutral       0.69      0.72      0.71      5123\n    positive       0.73      0.72      0.73      4137\n\n    accuracy                           0.74     15615\n   macro avg       0.74      0.74      0.74     15615\nweighted avg       0.75      0.74      0.74     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.727290797058239,
+    "code_switched_accuracy": 0.7217194570135747
+  },
+  "sota_voting_word_char": {
+    "accuracy": 0.7883445405059238,
+    "precision_macro": 0.786117522429549,
+    "recall_macro": 0.7850233279804445,
+    "macro_f1": 0.7851200217057066,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.84      0.81      0.82      6355\n     neutral       0.74      0.79      0.76      5123\n    positive       0.78      0.76      0.77      4137\n\n    accuracy                           0.79     15615\n   macro avg       0.79      0.79      0.79     15615\nweighted avg       0.79      0.79      0.79     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.7769827072152653,
+    "code_switched_accuracy": 0.7929864253393665
+  },
+  "sota_extra_trees_word_char": {
+    "accuracy": 0.7455651617034902,
+    "precision_macro": 0.7469162495600692,
+    "recall_macro": 0.746523456135988,
+    "macro_f1": 0.7441969351148767,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.82      0.72      0.77      6355\n     neutral       0.68      0.79      0.73      5123\n    positive       0.74      0.73      0.74      4137\n\n    accuracy                           0.75     15615\n   macro avg       0.75      0.75      0.74     15615\nweighted avg       0.75      0.75      0.75     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.7260981912144703,
+    "code_switched_accuracy": 0.7352941176470589
+  },
+  "sota_gradient_boosting_features": {
+    "accuracy": 0.5828370156900416,
+    "precision_macro": 0.5959528805227392,
+    "recall_macro": 0.5689742811675268,
+    "macro_f1": 0.5678917512488532,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.63      0.60      0.61      6355\n     neutral       0.53      0.71      0.61      5123\n    positive       0.64      0.39      0.48      4137\n\n    accuracy                           0.58     15615\n   macro avg       0.60      0.57      0.57     15615\nweighted avg       0.60      0.58      0.58     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.6072351421188631,
+    "code_switched_accuracy": 0.6131221719457014
+  },
+  "sota_mlp_word_char": {
+    "accuracy": 0.7297470381043868,
+    "precision_macro": 0.726641500145203,
+    "recall_macro": 0.7320302137285951,
+    "macro_f1": 0.7275940891178978,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.81      0.72      0.76      6355\n     neutral       0.68      0.73      0.70      5123\n    positive       0.69      0.75      0.72      4137\n\n    accuracy                           0.73     15615\n   macro avg       0.73      0.73      0.73     15615\nweighted avg       0.74      0.73      0.73     15615\n",
+    "urdu_only_accuracy": 0.3333333333333333,
+    "roman_only_accuracy": 0.7264957264957265,
+    "code_switched_accuracy": 0.7352941176470589
+  }
+}

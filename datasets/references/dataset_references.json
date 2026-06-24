@@ -1,0 +1,100 @@
+[
+  {
+    "file_name": "Daraz Labelled Review Dataset with Sentiments and Features.csv",
+    "absolute_path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Daraz Labelled Review Dataset with Sentiments and Features.csv",
+    "rows": 3923,
+    "columns": [
+      "Unnamed: 0",
+      "Product_ID",
+      "Customer_Name",
+      "Customer_ID",
+      "Date",
+      "Rating",
+      "Spam(1) and Not Spam(0)",
+      "Reviews",
+      "Sentiment",
+      "Features"
+    ],
+    "detected_text_column": "Reviews",
+    "detected_sentiment_column": "Sentiment",
+    "detected_emotion_column": null,
+    "detected_domain_column": "Product_ID",
+    "reference_name": "Daraz Labelled Review Dataset With Sentiments And Features",
+    "source_type": "CSV",
+    "processing_status": "processed"
+  },
+  {
+    "file_name": "RomanUrdu_NLP_Sentiment-Corpus.csv",
+    "absolute_path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\RomanUrdu_NLP_Sentiment-Corpus.csv",
+    "rows": 134053,
+    "columns": [
+      "message",
+      "label",
+      "char_length",
+      "word_length"
+    ],
+    "detected_text_column": "message",
+    "detected_sentiment_column": "label",
+    "detected_emotion_column": null,
+    "detected_domain_column": null,
+    "reference_name": "RomanUrdu NLP Sentiment Corpus",
+    "source_type": "CSV",
+    "processing_status": "processed"
+  },
+  {
+    "file_name": "RU-EN-Emotion Dataset.csv",
+    "absolute_path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\RU-EN-Emotion Dataset.csv",
+    "rows": 20000,
+    "columns": [
+      "Unnamed: 0",
+      "Tweets",
+      "Level 1",
+      "Level 2"
+    ],
+    "detected_text_column": "Tweets",
+    "detected_sentiment_column": null,
+    "detected_emotion_column": "Level 2",
+    "detected_domain_column": null,
+    "reference_name": "RU EN Emotion Dataset",
+    "source_type": "CSV",
+    "processing_status": "processed"
+  },
+  {
+    "file_name": "Urdu Tweets Dataset.csv",
+    "absolute_path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Urdu Tweets Dataset.csv",
+    "rows": 1048000,
+    "columns": [
+      "Id",
+      "Text",
+      "Emotions",
+      "Category"
+    ],
+    "detected_text_column": "Text",
+    "detected_sentiment_column": null,
+    "detected_emotion_column": "Category",
+    "detected_domain_column": "Category",
+    "reference_name": "Urdu Tweets Dataset",
+    "source_type": "CSV",
+    "processing_status": "processed"
+  },
+  {
+    "file_name": "train.csv",
+    "absolute_path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\train.csv",
+    "rows": 2730,
+    "columns": [
+      "id",
+      "text",
+      "emotion",
+      "language",
+      "source",
+      "topic"
+    ],
+    "detected_text_column": "text",
+    "detected_sentiment_column": null,
+    "detected_emotion_column": "emotion",
+    "detected_domain_column": "source",
+    "reference_name": "Train",
+    "source_type": "CSV",
+    "processing_status": "processed"
+  }
+]

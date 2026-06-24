@@ -1,0 +1,57 @@
+{
+  "rows": 1006774,
+  "sources": {
+    "Urdu Tweets Dataset": 874233,
+    "RomanUrdu NLP Sentiment Corpus": 108890,
+    "RU EN Emotion Dataset": 19721,
+    "Daraz Labelled Review Dataset With Sentiments And Features": 3852,
+    "Train": 78
+  },
+  "languages": {
+    "urdu_english_code_switched": 463487,
+    "urdu": 410639,
+    "unknown": 65323,
+    "roman_urdu": 47410,
+    "roman_urdu_english_code_switched": 10695,
+    "english": 9142,
+    "hi": 39,
+    "en": 39
+  },
+  "scripts": {
+    "mixed": 463487,
+    "urdu": 410639,
+    "latin": 132490,
+    "unknown": 158
+  },
+  "sentiments": {
+    "unknown": 894032,
+    "negative": 45042,
+    "neutral": 37454,
+    "positive": 30246
+  },
+  "emotions": {
+    "unknown": 512333,
+    "joy": 341451,
+    "joy , joy": 46796,
+    "sadness": 39833,
+    "disgust ,": 13930,
+    "joy', 'joy": 13060,
+    "neutral": 11499,
+    "anger": 6028,
+    "disgust , joy": 3172,
+    "joy', 'joy', 'joy": 2965,
+    "sad', 'sad": 2437,
+    "joy, sad": 2078,
+    "surprice": 1405,
+    "fear ,": 1388,
+    "disgust": 1070
+  },
+  "code_switching": {
+    "False": 532592,
+    "True": 474182
+  },
+  "confidence": {
+    "gold": 607183,
+    "unlabeled": 399591
+  }
+}

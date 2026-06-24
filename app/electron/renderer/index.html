@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SentiVerse AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="../node_modules/plotly.js-dist-min/plotly.min.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">SentiVerse AI</div>
+    <button data-page="home" class="active">Home</button>
+    <button data-page="text">Text Analysis</button>
+    <button data-page="voice">Voice Analysis</button>
+    <button data-page="csv">CSV Upload</button>
+    <button data-page="dashboard">Dashboard</button>
+    <button data-page="models">Our Training Models</button>
+    <button data-page="explainability">Explainability</button>
+    <button data-page="privacy">Dataset & Privacy</button>
+    <button data-page="about">About</button>
+  </aside>
+  <main>
+    <header>
+      <div>
+        <h1 id="page-title">Home</h1>
+        <p id="page-subtitle">Multilingual sentiment, emotion, uncertainty, and reference-aware reasoning.</p>
+      </div>
+      <button id="theme-toggle" title="Toggle theme">◐</button>
+    </header>
+    <section id="content"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

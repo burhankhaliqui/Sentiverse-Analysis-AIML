@@ -1,0 +1,34 @@
+{
+  "files": {
+    "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Daraz Labelled Review Dataset with Sentiments and Features.csv": {
+      "path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Daraz Labelled Review Dataset with Sentiments and Features.csv",
+      "size": 969471,
+      "mtime": 1779071074.3506458,
+      "sha1": "1e6538fffae081a8c494055c94212a5178e75ded"
+    },
+    "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\RomanUrdu_NLP_Sentiment-Corpus.csv": {
+      "path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\RomanUrdu_NLP_Sentiment-Corpus.csv",
+      "size": 11707973,
+      "mtime": 1779046931.850901,
+      "sha1": "08f91aa6788699707cac313fe9737c5a63ed87b2"
+    },
+    "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\RU-EN-Emotion Dataset.csv": {
+      "path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\RU-EN-Emotion Dataset.csv",
+      "size": 2641073,
+      "mtime": 1779071042.1514962,
+      "sha1": "9471f6de702d072cebb9e3238b5a5ac65bc328ea"
+    },
+    "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Urdu Tweets Dataset.csv": {
+      "path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\SentiVerse-AI\\Urdu Tweets Dataset.csv",
+      "size": 220354050,
+      "mtime": 1779071614.1005971,
+      "sha1": "7ee8ee4574eeb4bd72995345d5e3dfd89d5dbe79"
+    },
+    "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\train.csv": {
+      "path": "C:\\Users\\burha\\OneDrive\\Desktop\\ass\\ml project\\train.csv",
+      "size": 257099,
+      "mtime": 1769612978.0,
+      "sha1": "6bc5c3d1880ee0389ddddc96b264bca13c8cc3b9"
+    }
+  }
+}

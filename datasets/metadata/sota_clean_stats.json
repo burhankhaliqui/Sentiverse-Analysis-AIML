@@ -1,0 +1,18 @@
+{
+  "cleaning": {
+    "input_rows": 112742,
+    "after_sentiment_filter": 112742,
+    "removed_invalid_sentiment": 0,
+    "after_text_quality_filter": 111988,
+    "removed_text_quality": 754,
+    "conflicting_texts": 3922,
+    "conflicting_rows_removed": 7888,
+    "duplicate_same_label_rows_removed": 0,
+    "final_rows": 104100
+  },
+  "sentiment_distribution": {
+    "negative": 42363,
+    "neutral": 34155,
+    "positive": 27582
+  }
+}

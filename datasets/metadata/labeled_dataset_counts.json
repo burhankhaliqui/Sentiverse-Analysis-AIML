@@ -1,0 +1,8 @@
+{
+  "original_rows": 1006774,
+  "removed_unknown_rows": 894032,
+  "remaining_labeled_rows": 112742,
+  "positive_count": 30246,
+  "negative_count": 45042,
+  "neutral_count": 37454
+}

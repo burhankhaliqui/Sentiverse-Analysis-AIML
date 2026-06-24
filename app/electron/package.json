@@ -1,0 +1,14 @@
+{
+  "name": "sentiverse-ai",
+  "version": "1.0.0",
+  "description": "Voice-enabled multilingual agentic sentiment and emotion intelligence platform",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^33.2.1",
+    "plotly.js-dist-min": "^2.35.2"
+  },
+  "devDependencies": {}
+}

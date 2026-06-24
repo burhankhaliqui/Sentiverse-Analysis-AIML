@@ -1,0 +1,202 @@
+{
+  "logistic_regression_hybrid": {
+    "accuracy": 0.7329706717123936,
+    "precision_macro": 0.730617304863876,
+    "recall_macro": 0.7320697909686147,
+    "macro_f1": 0.7307638093288286,
+    "confusion_matrix": [
+      [
+        5035,
+        1161,
+        561
+      ],
+      [
+        828,
+        4041,
+        749
+      ],
+      [
+        433,
+        784,
+        3320
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.80      0.75      0.77      6757\n     neutral       0.68      0.72      0.70      5618\n    positive       0.72      0.73      0.72      4537\n\n    accuracy                           0.73     16912\n   macro avg       0.73      0.73      0.73     16912\nweighted avg       0.74      0.73      0.73     16912\n",
+    "urdu_only_accuracy": 0.75,
+    "roman_only_accuracy": 0.7241623825562844,
+    "code_switched_accuracy": 0.7208171206225681
+  },
+  "linear_svm_hybrid": {
+    "accuracy": 0.7234508041627247,
+    "precision_macro": 0.7204091125646629,
+    "recall_macro": 0.7202343966484991,
+    "macro_f1": 0.7201884855609686,
+    "confusion_matrix": [
+      [
+        5112,
+        1117,
+        528
+      ],
+      [
+        946,
+        3910,
+        762
+      ],
+      [
+        516,
+        808,
+        3213
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.78      0.76      0.77      6757\n     neutral       0.67      0.70      0.68      5618\n    positive       0.71      0.71      0.71      4537\n\n    accuracy                           0.72     16912\n   macro avg       0.72      0.72      0.72     16912\nweighted avg       0.72      0.72      0.72     16912\n",
+    "urdu_only_accuracy": 0.75,
+    "roman_only_accuracy": 0.7122850558411629,
+    "code_switched_accuracy": 0.7071984435797666
+  },
+  "naive_bayes_hybrid": {
+    "accuracy": 0.7133987701040682,
+    "precision_macro": 0.7138100345673176,
+    "recall_macro": 0.7059702775439956,
+    "macro_f1": 0.7089578424517541,
+    "confusion_matrix": [
+      [
+        5206,
+        1086,
+        465
+      ],
+      [
+        1142,
+        3875,
+        601
+      ],
+      [
+        633,
+        920,
+        2984
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.75      0.77      0.76      6757\n     neutral       0.66      0.69      0.67      5618\n    positive       0.74      0.66      0.70      4537\n\n    accuracy                           0.71     16912\n   macro avg       0.71      0.71      0.71     16912\nweighted avg       0.71      0.71      0.71     16912\n",
+    "urdu_only_accuracy": 0.75,
+    "roman_only_accuracy": 0.701294096791349,
+    "code_switched_accuracy": 0.7149805447470817
+  },
+  "random_forest_hybrid": {
+    "accuracy": 0.6313859981078525,
+    "precision_macro": 0.6624334062225858,
+    "recall_macro": 0.6303556680085513,
+    "macro_f1": 0.6281977805686259,
+    "confusion_matrix": [
+      [
+        3755,
+        2394,
+        608
+      ],
+      [
+        651,
+        4493,
+        474
+      ],
+      [
+        489,
+        1618,
+        2430
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.77      0.56      0.64      6757\n     neutral       0.53      0.80      0.64      5618\n    positive       0.69      0.54      0.60      4537\n\n    accuracy                           0.63     16912\n   macro avg       0.66      0.63      0.63     16912\nweighted avg       0.67      0.63      0.63     16912\n",
+    "urdu_only_accuracy": 0.25,
+    "roman_only_accuracy": 0.6497074986704485,
+    "code_switched_accuracy": 0.6284046692607004
+  },
+  "ensemble_voting_hybrid": {
+    "accuracy": 0.7248699148533586,
+    "precision_macro": 0.7277707744494673,
+    "recall_macro": 0.7191003805056707,
+    "macro_f1": 0.721579727188587,
+    "confusion_matrix": [
+      [
+        5078,
+        1222,
+        457
+      ],
+      [
+        916,
+        4173,
+        529
+      ],
+      [
+        583,
+        946,
+        3008
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.77      0.75      0.76      6757\n     neutral       0.66      0.74      0.70      5618\n    positive       0.75      0.66      0.71      4537\n\n    accuracy                           0.72     16912\n   macro avg       0.73      0.72      0.72     16912\nweighted avg       0.73      0.72      0.73     16912\n",
+    "urdu_only_accuracy": 0.75,
+    "roman_only_accuracy": 0.7197305442297465,
+    "code_switched_accuracy": 0.7071984435797666
+  },
+  "gradient_boosting_engineered_features": {
+    "accuracy": 0.5680581835383159,
+    "precision_macro": 0.5809389324776537,
+    "recall_macro": 0.5536998523485929,
+    "macro_f1": 0.5535157443437496,
+    "confusion_matrix": [
+      [
+        4058,
+        2073,
+        626
+      ],
+      [
+        1388,
+        3832,
+        398
+      ],
+      [
+        1368,
+        1452,
+        1717
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.60      0.60      0.60      6757\n     neutral       0.52      0.68      0.59      5618\n    positive       0.63      0.38      0.47      4537\n\n    accuracy                           0.57     16912\n   macro avg       0.58      0.55      0.55     16912\nweighted avg       0.58      0.57      0.56     16912\n",
+    "urdu_only_accuracy": 0.5,
+    "roman_only_accuracy": 0.599184541747917,
+    "code_switched_accuracy": 0.5651750972762646
+  },
+  "mlp_neural_network": {
+    "accuracy": 0.6866130558183539,
+    "macro_f1": 0.6840090369799784,
+    "report": "              precision    recall  f1-score   support\n\n    negative       0.75      0.70      0.73      6757\n     neutral       0.64      0.66      0.65      5618\n    positive       0.66      0.70      0.68      4537\n\n    accuracy                           0.69     16912\n   macro avg       0.68      0.69      0.68     16912\nweighted avg       0.69      0.69      0.69     16912\n",
+    "urdu_only_accuracy": 0.5,
+    "roman_only_accuracy": 0.681283422459893,
+    "code_switched_accuracy": 0.6640776699029126
+  }
+}

@@ -1,0 +1,52 @@
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node/Electron dependencies and builds
+node_modules/
+app/electron/node_modules/
+dist/
+build/
+out/
+
+# Logs and runtime files
+logs/
+*.log
+*.tmp
+*.temp
+
+# Large datasets and generated data artifacts
+data_sources/
+datasets/*.csv
+datasets/features/*.csv
+datasets/splits/*.csv
+datasets.zip
+*.zip
+
+# Trained models and downloaded pretrained weights
+models/**/*.joblib
+models/pretrained/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Keep lightweight metadata, reports, code, and visuals tracked
+!datasets/metadata/
+!datasets/metadata/**
+!datasets/references/
+!datasets/references/**

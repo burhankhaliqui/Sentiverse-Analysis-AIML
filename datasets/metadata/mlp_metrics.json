@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.6814096499526963,
+  "macro_f1": 0.6781910587416338,
+  "report": "              precision    recall  f1-score   support\n\n    negative       0.75      0.71      0.73      6757\n     neutral       0.65      0.63      0.64      5618\n    positive       0.64      0.71      0.67      4537\n\n    accuracy                           0.68     16912\n   macro avg       0.68      0.68      0.68     16912\nweighted avg       0.68      0.68      0.68     16912\n",
+  "urdu_only_accuracy": 0.75,
+  "roman_only_accuracy": 0.6739939726998759,
+  "code_switched_accuracy": 0.6702334630350194
+}
